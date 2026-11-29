@@ -2,38 +2,6 @@
 window.DATA = {
  "events": [
   {
-   "id": 72,
-   "iso": "2026-11-28",
-   "dag": 28,
-   "maandnr": 11,
-   "jaar": 2026,
-   "maand": "2026-11",
-   "tijd": "20:15",
-   "titel": "Over de liefde",
-   "prijs": 31.5,
-   "ticket": "https://www.spant.org/voorstellingen/over-de-liefde",
-   "status": "in verkoop",
-   "provincie": "Noord-Holland",
-   "themas": [
-    "Maatschappij"
-   ],
-   "zaal": {
-    "id": 42,
-    "naam": "Spant!",
-    "stad": "Bussum",
-    "opkaart": true,
-    "lat": 52.2700169,
-    "lon": 5.1751674
-   },
-   "podcasts": [
-    {
-     "naam": "Aaf en Lies lossen het wel weer op",
-     "slug": "aaf-en-lies-lossen-het-wel-weer-op",
-     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/e9/f2/f5e9f2bb-7a5c-f898-cba3-30643cbb762d/mza_1742018322004028896.jpg/600x600bb.png"
-    }
-   ]
-  },
-  {
    "id": 34,
    "iso": "2026-11-29",
    "dag": 29,
