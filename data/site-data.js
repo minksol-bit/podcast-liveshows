@@ -2,38 +2,6 @@
 window.DATA = {
  "events": [
   {
-   "id": 39,
-   "iso": "2026-12-12",
-   "dag": 12,
-   "maandnr": 12,
-   "jaar": 2026,
-   "maand": "2026-12",
-   "tijd": "20:00",
-   "titel": "Boekestijn & De Wijk Live - De Eindejaarsshow van 2026",
-   "prijs": 21.0,
-   "ticket": "https://www.chasse.nl/nl/programma/boekestijn-de-wijk-live-eindejaars-26-cpbk",
-   "status": "uitverkocht",
-   "provincie": "Noord-Brabant",
-   "themas": [
-    "Nieuws & politiek"
-   ],
-   "zaal": {
-    "id": 27,
-    "naam": "Chassé Theater",
-    "stad": "Breda",
-    "opkaart": true,
-    "lat": 51.5874733,
-    "lon": 4.7821816
-   },
-   "podcasts": [
-    {
-     "naam": "Boekestijn en De Wijk",
-     "slug": "boekestijn-en-de-wijk",
-     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/7d/f0/e7/7df0e76d-b705-cf2a-94c6-a10ff291497e/mza_16718794314625024290.jpg/600x600bb.png"
-    }
-   ]
-  },
-  {
    "id": 40,
    "iso": "2026-12-14",
    "dag": 14,
