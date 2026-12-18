@@ -2,38 +2,6 @@
 window.DATA = {
  "events": [
   {
-   "id": 42,
-   "iso": "2026-12-17",
-   "dag": 17,
-   "maandnr": 12,
-   "jaar": 2026,
-   "maand": "2026-12",
-   "tijd": "20:00",
-   "titel": "Boekestijn & De Wijk Live - De Eindejaarsshow van 2026",
-   "prijs": 31.5,
-   "ticket": "https://luxortheater.nl/agenda/boekestijn-de-wijk-live-58804",
-   "status": "in verkoop",
-   "provincie": "Zuid-Holland",
-   "themas": [
-    "Nieuws & politiek"
-   ],
-   "zaal": {
-    "id": 6,
-    "naam": "Nieuwe Luxor Theater",
-    "stad": "Rotterdam",
-    "opkaart": true,
-    "lat": 51.9067814,
-    "lon": 4.4911848
-   },
-   "podcasts": [
-    {
-     "naam": "Boekestijn en De Wijk",
-     "slug": "boekestijn-en-de-wijk",
-     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/7d/f0/e7/7df0e76d-b705-cf2a-94c6-a10ff291497e/mza_16718794314625024290.jpg/600x600bb.png"
-    }
-   ]
-  },
-  {
    "id": 43,
    "iso": "2026-12-21",
    "dag": 21,
